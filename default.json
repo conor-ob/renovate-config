@@ -3,7 +3,7 @@
   "description": "Baseline for every conor-ob repo. Each rule gives its reason in its description.",
   "extends": ["config:best-practices", ":enableVulnerabilityAlerts"],
   "timezone": "Europe/Dublin",
-  "schedule": ["at any time"],
+  "schedule": ["* 0-8 * * *"],
   "automergeSchedule": ["at any time"],
   "rangeStrategy": "bump",
   "prHourlyLimit": 0,
