@@ -3,9 +3,10 @@
   "description": "Astro sites. TypeScript majors wait for @astrojs/check. Guard: strict peer dependencies. Extend after default.",
   "packageRules": [
     {
-      "description": "TypeScript and @astrojs/check are a peer-bound Lockstep set. TypeScript majors aren't offered until @astrojs/check's peer range allows them (0.9.12 allows ^5.0.0 || ^6.0.0). Remove this rule once it does.",
+      "description": "TypeScript and @astrojs/check are a peer-bound Lockstep set. TypeScript majors aren't offered until @astrojs/check's peer range allows them (0.9.12 allows ^5.0.0 || ^6.0.0). Only a TypeScript still below 7 is held, because that is the copy astro check runs on. A repo can keep a TypeScript 7 for its other packages, in its own catalog, and that one still gets majors. Raise the bound when @astrojs/check allows the next major.",
       "matchPackageNames": ["typescript"],
       "matchUpdateTypes": ["major"],
+      "matchCurrentVersion": "<7",
       "enabled": false
     }
   ]
