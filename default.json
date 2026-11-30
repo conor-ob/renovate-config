@@ -9,6 +9,7 @@
   "prHourlyLimit": 0,
   "prConcurrentLimit": 10,
   "assignees": ["conor-ob"],
+  "assignAutomerge": false,
   "dependencyDashboard": { "enabled": true },
   "semanticCommits": "enabled",
   "semanticCommitScope": "deps",
