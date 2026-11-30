@@ -8,6 +8,7 @@
   "rangeStrategy": "bump",
   "prHourlyLimit": 0,
   "prConcurrentLimit": 10,
+  "assignees": ["conor-ob"],
   "dependencyDashboard": { "enabled": true },
   "semanticCommits": "enabled",
   "semanticCommitScope": "deps",
