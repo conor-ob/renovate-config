@@ -14,10 +14,8 @@
   "semanticCommits": "enabled",
   "semanticCommitScope": "deps",
   "lockFileMaintenance": {
-    "description": "Monthly, on the first Monday, instead of config:best-practices' weekly refresh.",
-    "enabled": true,
-    "automerge": true,
-    "schedule": ["* 0-8 1-7 * 1"]
+    "description": "Automerge the weekly refresh that config:best-practices schedules (early Monday mornings), so it needs no review.",
+    "automerge": true
   },
   "customManagers": [
     {
