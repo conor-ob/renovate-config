@@ -2,7 +2,7 @@
   "name": "renovate-config",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=26"
   },
@@ -10,6 +10,6 @@
     "validate": "sh scripts/validate.sh"
   },
   "devDependencies": {
-    "renovate": "44.263.5"
+    "renovate": "44.264.1"
   }
 }
