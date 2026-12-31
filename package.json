@@ -10,6 +10,6 @@
     "validate": "sh scripts/validate.sh"
   },
   "devDependencies": {
-    "renovate": "45.49.13"
+    "renovate": "45.50.2"
   }
 }
